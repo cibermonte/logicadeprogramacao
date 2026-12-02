@@ -1,0 +1,32 @@
+A tecla shift é uma tecla inversora que inverte o estado da fonte, direção com sentido e aciona caracteres superior em teclas de duplos caracteres 
+Gabriel.
+ctrl + c= copiar
+ctrl + v = colar 
+ctrl + a = selecionar tudo 
+ctrl + z = desfazer
+crtl + y= refazer
+
+SALVAR ARQUIVOS
+
+-Todo arquivo possui um endereço:
+1- na memoria 
+2- disco
+
+C:/pasta/pasta/arquivo.txt
+
+extensão são caracteres que definem sua natureza.
+
+nomedoarquivo.py
+
+.exe
+.docx
+.xlsx
+.php-
+.java-
+.js-
+.py-
+.asp-
+.jpg-
+.png-
+.pdf-
+
