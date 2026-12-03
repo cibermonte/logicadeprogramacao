@@ -20,3 +20,13 @@ para o sistema permitir atualizacao.-->
 git add
 git commit -m "aula 1 sobre git hub"
 git push
+
+##rotinapara atualizar local (dowload)
+git pull origin main  
+
+o main  é a branch principal do repositorio 
+
+## uso de branch
+git branch
+<!-- listar -->
+
