@@ -1,0 +1,5 @@
+print("=" *20)
+print("SISTEMA AUTOMATICO")
+print("=" *20)
+print("Total da venda:", 50 * 3)
+print("Saldo restante:",200 - 80)
