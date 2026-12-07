@@ -1,0 +1,11 @@
+INÍCIO
+
+Definir produção_manhã = 120
+
+Definir produção_tarde = 150
+
+Calcular produção_total = produção_manhã + produção_tarde
+
+Escreva produção_total
+
+FIM

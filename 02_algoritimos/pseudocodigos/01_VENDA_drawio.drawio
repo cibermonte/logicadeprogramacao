@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Página-1">
+    <mxGraphModel dx="2208" dy="1138" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-5" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;fontSize=11;endArrow=block;endFill=0;endSize=8;strokeWidth=1;shadow=0;labelBackgroundColor=none;" value="">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="270" y="210" as="sourcePoint" />
+            <mxPoint x="220" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-12" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="DRDZM97olk926mH3abIB-0" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DRDZM97olk926mH3abIB-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="INÍCIO" vertex="1">
+          <mxGeometry height="80" width="120" x="185" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-33" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="DRDZM97olk926mH3abIB-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DRDZM97olk926mH3abIB-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="INDENTIFICADOR DE NECESSIDADE" vertex="1">
+          <mxGeometry height="100" width="200" x="145" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-11" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="FIM" vertex="1">
+          <mxGeometry height="80" width="120" x="185" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-32" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="DRDZM97olk926mH3abIB-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DRDZM97olk926mH3abIB-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-4" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;RECEBER CLIENTE&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="220" x="135" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-36" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="DRDZM97olk926mH3abIB-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DRDZM97olk926mH3abIB-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-22" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="REGISTRAR ATENDIMENTO" vertex="1">
+          <mxGeometry height="70" width="200" x="135" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-29" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="710" as="sourcePoint" />
+            <mxPoint x="260" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-35" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DRDZM97olk926mH3abIB-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245" y="820" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DRDZM97olk926mH3abIB-30" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="ENCERRAR ATENDIMENTO" vertex="1">
+          <mxGeometry height="50" width="290" x="100" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
