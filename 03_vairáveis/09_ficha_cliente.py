@@ -1,0 +1,10 @@
+nome = input("Nome do cliente: ")
+telefone = input("Telefone: ")
+email = input("E-mail: ")
+limite = float(input("Limite de crédito: "))
+
+print("\nFICHA DO CLIENTE")
+print(f"Nome: {nome}")
+print(f"Telefone: {telefone}")
+print(f"E-mail: {email}")
+print(f"Limite: R$ {limite:.2f}")
