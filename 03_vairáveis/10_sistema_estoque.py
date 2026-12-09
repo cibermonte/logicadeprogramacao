@@ -1,6 +1,5 @@
-produto = input("digite o numero do produto:")
-estoque_inicial =int(input("digite o estoque inicial:"))
-entrada = int (input("digite a quantidade de entrada"))
-saida = int (input("digite a quantidade vendida:"))
-
-estoque_final = estoque_inicial + entrada - saida                    
+nome = input ("nome do cliente:")
+data_de_nascimento = input ("digite sua data de nascimento:")
+empresa = input ("digite o nome da empresa:")
+função = input ("digite sua função:")
+horario_de_funcionamento = float (input ("digite seu horario: "))
